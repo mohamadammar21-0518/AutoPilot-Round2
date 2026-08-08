@@ -5,6 +5,7 @@ from .audit import router as audit_router
 from .auth import router as auth_router
 from .examples import router as examples_router
 from .health import router as health_router
+from .data_manager import router as data_manager_router
 from .insights import router as insights_router
 from .items import router as items_router
 
@@ -16,6 +17,7 @@ __all__ = [
     "agent_router",
     "ai_policies_router",
     "audit_router",
+    "data_manager_router",
     "insights_router",
     "items_router",
     "examples_router",

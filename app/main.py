@@ -27,6 +27,7 @@ from .routers import (
     agent_router,
     ai_policies_router,
     insights_router,
+    data_manager_router,
     audit_router,
     auth_router,
     examples_router,
@@ -165,6 +166,9 @@ api_router.include_router(ai_policies_router)
 
 # AI Insights engine
 api_router.include_router(insights_router)
+
+# Data Manager — integration health
+api_router.include_router(data_manager_router)
 
 # Authorization examples
 api_router.include_router(examples_router)
