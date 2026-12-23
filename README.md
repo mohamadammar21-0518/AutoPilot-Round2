@@ -1,5 +1,7 @@
 # 🚀 AutoPilot Template
 
+This Round 2 project builds on the AutoPilot hackathon template. Its [policy engine](app/services/policy_engine.py) evaluates outreach against consent, minimum lead score, and territory capacity. Inspect the returned reasons and thresholds to see why a request passes or is blocked.
+
 Your AI Command Center starter kit for the AutoPilot Hackathon.
 
 Build an intelligent, multi-agent command center that automates business processes with AI — while keeping humans in the loop for oversight and exception handling.
